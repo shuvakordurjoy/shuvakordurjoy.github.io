@@ -3,7 +3,6 @@ window.PORTFOLIO_CONFIG = {
       personal: {
         fullName: "Durjoy",
         fullLegalName: "Shuvakor Bhowmik Durjoy",
-        studentId: "222-322-801",
         monogram: "DJ",
         headerBrand: "PORTFOLIO BY DURJOY",
         professionalIdentity: "Textile Engineering Graduate | Creative Professional | Technology Enthusiast",
@@ -59,7 +58,6 @@ window.PORTFOLIO_CONFIG = {
         institution: "BGMEA University of Fashion & Technology (BUFT)",
         degree: "Bachelor of Science (B.Sc.) in Textile Engineering",
         graduationYear: "2026",
-        studentId: "222-322-801",
         field: "Textile Engineering",
         country: "Bangladesh"
       },
@@ -69,7 +67,6 @@ window.PORTFOLIO_CONFIG = {
         position: "Textile Engineering Intern",
         experienceType: "Industrial Internship",
         duration: "24th February 2026 – 04th April 2026 (6 Weeks)",
-        refNo: "KDS/TEX/HR&ADMIN/26040007/2026",
         certificateDate: "05.04.2026",
         factoryLocation: "Mohara I/A, Chandgaon, Chattogram, Bangladesh",
         registeredOffice: "251-252 Nasirabad I/A, Chattogram-4211, Bangladesh",
@@ -157,22 +154,6 @@ window.PORTFOLIO_CONFIG = {
           },
           {
             id: "vis-3",
-            category: "Experimental Photographs",
-            figLabel: "Figure 5 · Washing Machinery & Sample Preparation",
-            title: "Tupesa Stone 75, Knit Denim T-Shirt Preparation & Jeanologia G2 Lab",
-            desc: "Laboratory machinery and sample preparation: a) Tupesa Stone 75 front-loading machine with RT-1 controller, b) Knit Denim T-shirt pattern cutting (0.5 kg garment weight), and c) Jeanologia G2 Lab gas-phase ozone washing machine.",
-            imgKey: "fig5ExperimentalMachines"
-          },
-          {
-            id: "vis-4",
-            category: "Experimental Photographs",
-            figLabel: "Figure 7 · Laboratory Wet Processing Unit",
-            title: "Jeanologia ColorBox18 Washing & Softening Machine",
-            desc: "Jeanologia ColorBox18 apparatus utilized for low-liquor-ratio desizing, bio-polishing enzyme treatment, neutralization, and softening operations.",
-            imgKey: "fig7ColorBox18"
-          },
-          {
-            id: "vis-5",
             category: "Comparison Charts",
             figLabel: "Figure 11 · Water Consumption Analysis",
             title: "Water Consumption Comparison (Liters per Cycle)",
@@ -180,7 +161,7 @@ window.PORTFOLIO_CONFIG = {
             imgKey: "fig11WaterChart"
           },
           {
-            id: "vis-6",
+            id: "vis-4",
             category: "Comparison Charts",
             figLabel: "Figure 12 · Chemical Consumption & Savings",
             title: "Chemical Consumption per Sample & Ozone Savings Percentage",
@@ -188,15 +169,7 @@ window.PORTFOLIO_CONFIG = {
             imgKey: "fig12ChemicalChart"
           },
           {
-            id: "vis-7",
-            category: "Comparison Charts",
-            figLabel: "Figure 13 · Process Time Comparison",
-            title: "Total Processing Time Consumption (Minutes)",
-            desc: "Comparison of total cycle duration: Knit Denim completed in 153 min under Ozone Wash vs. 161 min under Acid Wash (8 min saved), while Single/Double Lacoste required 67 min vs. 60 min.",
-            imgKey: "fig13TimeChart"
-          },
-          {
-            id: "vis-8",
+            id: "vis-5",
             category: "Comparison Charts",
             figLabel: "Figure 14 · Energy Consumption Analysis",
             title: "Energy Consumption per Garment (kWh/garment)",
@@ -204,36 +177,12 @@ window.PORTFOLIO_CONFIG = {
             imgKey: "fig14EnergyChart"
           },
           {
-            id: "vis-9",
+            id: "vis-6",
             category: "Comparison Charts",
             figLabel: "Figure 9 · Jeanologia EIM v2.0 Assessment",
             title: "EIM v2.0 Environmental Impact Score Display",
             desc: "Jeanologia EIM v2.0 software benchmark evaluating Water Impact (L/kg), Energy Impact (kWh/kg), Chemical Impact (g/kg), Carbon Footprint (kg CO2/garment), and Total EIM Score.",
             imgKey: "fig9EimResult"
-          },
-          {
-            id: "vis-10",
-            category: "Comparison Charts",
-            figLabel: "Figure 3 · EIM v2.0 Benchmarking Thresholds",
-            title: "Jeanologia EIM v2.0 Classification Framework",
-            desc: "Ecological threshold classification system: 0–33 Low Impact (Green), 34–66 Medium Impact (Amber), and +66 High Impact (Red) across water, energy, chemical, and worker health categories.",
-            imgKey: "fig3EimSteps"
-          },
-          {
-            id: "vis-11",
-            category: "Experimental Photographs",
-            figLabel: "Figure 6 · Process Sequence Flowchart",
-            title: "Process Flow Comparison: Acid Wash vs. Ozone Wash on Knit Denim",
-            desc: "Sequential operational comparison illustrating a) Acid wash flow (Desizing → Rinse → Enzyme → Acid Wash → Neutralization → Rinse → Softening) and b) Ozone wash flow.",
-            imgKey: "fig6ProcessFlow"
-          },
-          {
-            id: "vis-12",
-            category: "Experimental Photographs",
-            figLabel: "Figure 1 & Figure 2 · Ozone Generation & Mechanism",
-            title: "Ozone Generation Workflow & Indigo Oxidation Reaction",
-            desc: "Chemical mechanism showing O3 (E = 2.07 eV) cleaving the olefin double bond of Indigo molecules into colorless/light Isatine and Anhydride Isatoic products.",
-            imgKey: "fig2OzoneReaction"
           }
         ]
       },
@@ -285,7 +234,7 @@ window.PORTFOLIO_CONFIG = {
             title: "01 — CONTINUOUS LEARNING",
             description: "I believe that knowledge has no final destination. There is always something new to learn and explore.",
             imageKey: "portraitFormal",
-            caption: "Academic rigor at BGMEA University of Fashion & Technology (BUFT) · Class of 2026"
+            caption: "Academic rigor at BGMEA University of Fashion & Technology (BUFT) · Class of 2022"
           },
           {
             num: "02",
